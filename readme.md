@@ -2,7 +2,7 @@
 ### Automated Categorized Slot Allocation, FIFO Queueing & Real-Time Billing in C
 
 <p align="center">
-  <strong>A modular C11 application that automates vehicle entry, categorized slot allocation, FIFO waiting queue management, real-time duration-based billing, and itemized ticket/receipt generation.</strong>
+  <strong>A modular C application that automates vehicle entry, categorized slot allocation, FIFO waiting queue management, real-time duration-based billing, and itemized ticket/receipt generation.</strong>
 </p>
 
 <p align="center">
