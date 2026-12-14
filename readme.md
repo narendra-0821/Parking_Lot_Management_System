@@ -96,8 +96,19 @@ Upon entry, each parked vehicle is dynamically allocated on the heap, assigned a
 
 ## 🏗️ System Architecture
 
-The application follows a modular architecture where `main.c` drives the interactive CLI menu and delegates operations to dedicated source modules sharing definitions through `main.h`.
+The application follows a modular architecture where main.c drives the interactive CLI menu and delegates operations to dedicated source modules sharing definitions through main.h.
 
+### 🖼️ System Block Diagram
+
+<p align="center">
+  <img src="Images/parking_lot_management.png"
+       alt="Parking Lot Management System"
+       width="100%">
+</p>
+
+<p align="center">
+  <em>Parking Lot Management System</em>
+</p>
 ### 🔷 Functional Architecture
 
 ```mermaid
