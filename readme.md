@@ -331,7 +331,6 @@ This repository uses a `makefile` to compile each `.c` module into an object fil
 
 - Persist active parking records and billing history to a local CSV or binary file across restarts.
 - Add duplicate `plate_number` validation across occupied slots and the waiting queue.
-- Guard `scanf("%d", &choice)` against non-numeric input to prevent infinite menu loops.
 - Add a `cleanup()` routine on exit and a `clean:` target in `makefile` for automated `valgrind` verification.
 
 ---
