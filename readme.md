@@ -101,7 +101,7 @@ The application follows a modular architecture where main.c drives the interacti
 ### 🖼️ System Block Diagram
 
 <p align="center">
-  <img src="Images/parking_lot_management.png"
+  <img src="Images/Parking_Lot_Management_System.png"
        alt="Parking Lot Management System"
        width="100%">
 </p>
