@@ -349,4 +349,4 @@ This repository uses a `makefile` to compile each `.c` module into an object fil
 **E-Mail:** narendramachavarapu274@gmail.com
 
 **Parking Lot Management System – Modular C11 Implementation**  
-**Language:** C (C99 / C11) · **Compiler:** GCC · **Build System:** GNU Make (`makefile`)
+**Language:** C · **Compiler:** GCC · **Build System:** GNU Make (`makefile`)
