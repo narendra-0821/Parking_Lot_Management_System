@@ -6,17 +6,17 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-C11-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Compiler-GCC-green?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Build-Makefile-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data_Structures-Array_%2B_Linked_List-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data_Structures-Array_%2B_Linked_List/Queue-purple?style=for-the-badge" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Time_Tracking-time.h_%2F_difftime-0EA5E9?style=flat-square" />
   <img src="https://img.shields.io/badge/Memory-Dynamic_(malloc%2Ffree)-8B5CF6?style=flat-square" />
   <img src="https://img.shields.io/badge/Architecture-Modular_C-14B8A6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Platform-Linux_%2F_POSIX-EF4444?style=flat-square" />
+  <img src="https://img.shields.io/badge/Platform-Linux-EF4444?style=flat-square" />
 </p>
 
 ---
